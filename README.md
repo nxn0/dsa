@@ -8,6 +8,7 @@ personal archive. code is pushed automatically.
 |  |
 | ------- |
 | [1396-count-servers-that-communicate](https://github.com/nxn0/dsa/tree/master/1396-count-servers-that-communicate) |
+| [1459-apply-discount-every-n-orders](https://github.com/nxn0/dsa/tree/master/1459-apply-discount-every-n-orders) |
 | [1477-product-of-the-last-k-numbers](https://github.com/nxn0/dsa/tree/master/1477-product-of-the-last-k-numbers) |
 | [1631-number-of-sub-arrays-with-odd-sum](https://github.com/nxn0/dsa/tree/master/1631-number-of-sub-arrays-with-odd-sum) |
 | [2012-process-tasks-using-servers](https://github.com/nxn0/dsa/tree/master/2012-process-tasks-using-servers) |
@@ -110,6 +111,7 @@ personal archive. code is pushed automatically.
 ## Hash Table
 |  |
 | ------- |
+| [1459-apply-discount-every-n-orders](https://github.com/nxn0/dsa/tree/master/1459-apply-discount-every-n-orders) |
 | [3576-find-subtree-sizes-after-changes](https://github.com/nxn0/dsa/tree/master/3576-find-subtree-sizes-after-changes) |
 ## Tree
 |  |
@@ -118,6 +120,7 @@ personal archive. code is pushed automatically.
 ## Design
 |  |
 | ------- |
+| [1459-apply-discount-every-n-orders](https://github.com/nxn0/dsa/tree/master/1459-apply-discount-every-n-orders) |
 | [1477-product-of-the-last-k-numbers](https://github.com/nxn0/dsa/tree/master/1477-product-of-the-last-k-numbers) |
 ## Data Stream
 |  |
