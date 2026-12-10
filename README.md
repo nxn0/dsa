@@ -13,6 +13,7 @@ personal archive. code is pushed automatically.
 | [1477-product-of-the-last-k-numbers](https://github.com/nxn0/dsa/tree/master/1477-product-of-the-last-k-numbers) |
 | [1631-number-of-sub-arrays-with-odd-sum](https://github.com/nxn0/dsa/tree/master/1631-number-of-sub-arrays-with-odd-sum) |
 | [2012-process-tasks-using-servers](https://github.com/nxn0/dsa/tree/master/2012-process-tasks-using-servers) |
+| [2388-replace-elements-in-an-array](https://github.com/nxn0/dsa/tree/master/2388-replace-elements-in-an-array) |
 | [2393-match-substring-after-replacement](https://github.com/nxn0/dsa/tree/master/2393-match-substring-after-replacement) |
 | [3372-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/nxn0/dsa/tree/master/3372-longest-strictly-increasing-or-strictly-decreasing-subarray) |
 | [3576-find-subtree-sizes-after-changes](https://github.com/nxn0/dsa/tree/master/3576-find-subtree-sizes-after-changes) |
@@ -108,6 +109,7 @@ personal archive. code is pushed automatically.
 |  |
 | ------- |
 | [2361-calculate-digit-sum-of-a-string](https://github.com/nxn0/dsa/tree/master/2361-calculate-digit-sum-of-a-string) |
+| [2388-replace-elements-in-an-array](https://github.com/nxn0/dsa/tree/master/2388-replace-elements-in-an-array) |
 ## Two Pointers
 |  |
 | ------- |
@@ -116,6 +118,7 @@ personal archive. code is pushed automatically.
 |  |
 | ------- |
 | [1459-apply-discount-every-n-orders](https://github.com/nxn0/dsa/tree/master/1459-apply-discount-every-n-orders) |
+| [2388-replace-elements-in-an-array](https://github.com/nxn0/dsa/tree/master/2388-replace-elements-in-an-array) |
 | [2393-match-substring-after-replacement](https://github.com/nxn0/dsa/tree/master/2393-match-substring-after-replacement) |
 | [3576-find-subtree-sizes-after-changes](https://github.com/nxn0/dsa/tree/master/3576-find-subtree-sizes-after-changes) |
 ## Tree
