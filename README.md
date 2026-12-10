@@ -56,6 +56,7 @@ personal archive. code is pushed automatically.
 ## Math
 |  |
 | ------- |
+| [0412-fizz-buzz](https://github.com/nxn0/dsa/tree/master/0412-fizz-buzz) |
 | [1477-product-of-the-last-k-numbers](https://github.com/nxn0/dsa/tree/master/1477-product-of-the-last-k-numbers) |
 | [1631-number-of-sub-arrays-with-odd-sum](https://github.com/nxn0/dsa/tree/master/1631-number-of-sub-arrays-with-odd-sum) |
 | [3702-maximum-subarray-with-equal-products](https://github.com/nxn0/dsa/tree/master/3702-maximum-subarray-with-equal-products) |
@@ -99,6 +100,7 @@ personal archive. code is pushed automatically.
 ## String
 |  |
 | ------- |
+| [0412-fizz-buzz](https://github.com/nxn0/dsa/tree/master/0412-fizz-buzz) |
 | [2243-check-if-all-as-appears-before-all-bs](https://github.com/nxn0/dsa/tree/master/2243-check-if-all-as-appears-before-all-bs) |
 | [2361-calculate-digit-sum-of-a-string](https://github.com/nxn0/dsa/tree/master/2361-calculate-digit-sum-of-a-string) |
 | [2393-match-substring-after-replacement](https://github.com/nxn0/dsa/tree/master/2393-match-substring-after-replacement) |
@@ -108,6 +110,7 @@ personal archive. code is pushed automatically.
 ## Simulation
 |  |
 | ------- |
+| [0412-fizz-buzz](https://github.com/nxn0/dsa/tree/master/0412-fizz-buzz) |
 | [2361-calculate-digit-sum-of-a-string](https://github.com/nxn0/dsa/tree/master/2361-calculate-digit-sum-of-a-string) |
 | [2388-replace-elements-in-an-array](https://github.com/nxn0/dsa/tree/master/2388-replace-elements-in-an-array) |
 ## Two Pointers
