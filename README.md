@@ -107,6 +107,7 @@ personal archive. code is pushed automatically.
 | [2879-minimum-changes-to-make-k-semi-palindromes](https://github.com/nxn0/dsa/tree/master/2879-minimum-changes-to-make-k-semi-palindromes) |
 | [3174-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/nxn0/dsa/tree/master/3174-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3576-find-subtree-sizes-after-changes](https://github.com/nxn0/dsa/tree/master/3576-find-subtree-sizes-after-changes) |
+| [4346-subsequence-after-one-replacement](https://github.com/nxn0/dsa/tree/master/4346-subsequence-after-one-replacement) |
 ## Simulation
 |  |
 | ------- |
@@ -117,6 +118,7 @@ personal archive. code is pushed automatically.
 |  |
 | ------- |
 | [2879-minimum-changes-to-make-k-semi-palindromes](https://github.com/nxn0/dsa/tree/master/2879-minimum-changes-to-make-k-semi-palindromes) |
+| [4346-subsequence-after-one-replacement](https://github.com/nxn0/dsa/tree/master/4346-subsequence-after-one-replacement) |
 ## Hash Table
 |  |
 | ------- |
