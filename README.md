@@ -101,6 +101,7 @@ personal archive. code is pushed automatically.
 |  |
 | ------- |
 | [0412-fizz-buzz](https://github.com/nxn0/dsa/tree/master/0412-fizz-buzz) |
+| [1954-replace-all-digits-with-characters](https://github.com/nxn0/dsa/tree/master/1954-replace-all-digits-with-characters) |
 | [2243-check-if-all-as-appears-before-all-bs](https://github.com/nxn0/dsa/tree/master/2243-check-if-all-as-appears-before-all-bs) |
 | [2361-calculate-digit-sum-of-a-string](https://github.com/nxn0/dsa/tree/master/2361-calculate-digit-sum-of-a-string) |
 | [2393-match-substring-after-replacement](https://github.com/nxn0/dsa/tree/master/2393-match-substring-after-replacement) |
