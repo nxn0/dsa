@@ -21,6 +21,7 @@ personal archive. code is pushed automatically.
 | [3674-count-non-decreasing-subarrays-after-k-operations](https://github.com/nxn0/dsa/tree/master/3674-count-non-decreasing-subarrays-after-k-operations) |
 | [3702-maximum-subarray-with-equal-products](https://github.com/nxn0/dsa/tree/master/3702-maximum-subarray-with-equal-products) |
 | [4041-climbing-stairs-ii](https://github.com/nxn0/dsa/tree/master/4041-climbing-stairs-ii) |
+| [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/nxn0/dsa/tree/master/4101-maximum-product-of-three-elements-after-one-replacement) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -60,10 +61,12 @@ personal archive. code is pushed automatically.
 | [1477-product-of-the-last-k-numbers](https://github.com/nxn0/dsa/tree/master/1477-product-of-the-last-k-numbers) |
 | [1631-number-of-sub-arrays-with-odd-sum](https://github.com/nxn0/dsa/tree/master/1631-number-of-sub-arrays-with-odd-sum) |
 | [3702-maximum-subarray-with-equal-products](https://github.com/nxn0/dsa/tree/master/3702-maximum-subarray-with-equal-products) |
+| [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/nxn0/dsa/tree/master/4101-maximum-product-of-three-elements-after-one-replacement) |
 | [4147-minimum-cost-to-acquire-required-items](https://github.com/nxn0/dsa/tree/master/4147-minimum-cost-to-acquire-required-items) |
 ## Greedy
 |  |
 | ------- |
+| [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/nxn0/dsa/tree/master/4101-maximum-product-of-three-elements-after-one-replacement) |
 | [4147-minimum-cost-to-acquire-required-items](https://github.com/nxn0/dsa/tree/master/4147-minimum-cost-to-acquire-required-items) |
 ## Stack
 |  |
@@ -152,4 +155,8 @@ personal archive. code is pushed automatically.
 |  |
 | ------- |
 | [2393-match-substring-after-replacement](https://github.com/nxn0/dsa/tree/master/2393-match-substring-after-replacement) |
+## Sorting
+|  |
+| ------- |
+| [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/nxn0/dsa/tree/master/4101-maximum-product-of-three-elements-after-one-replacement) |
 <!---LeetCode Topics End-->
