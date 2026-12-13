@@ -57,6 +57,7 @@ personal archive. code is pushed automatically.
 ## Math
 |  |
 | ------- |
+| [0029-divide-two-integers](https://github.com/nxn0/dsa/tree/master/0029-divide-two-integers) |
 | [0412-fizz-buzz](https://github.com/nxn0/dsa/tree/master/0412-fizz-buzz) |
 | [1477-product-of-the-last-k-numbers](https://github.com/nxn0/dsa/tree/master/1477-product-of-the-last-k-numbers) |
 | [1631-number-of-sub-arrays-with-odd-sum](https://github.com/nxn0/dsa/tree/master/1631-number-of-sub-arrays-with-odd-sum) |
@@ -159,4 +160,8 @@ personal archive. code is pushed automatically.
 |  |
 | ------- |
 | [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/nxn0/dsa/tree/master/4101-maximum-product-of-three-elements-after-one-replacement) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0029-divide-two-integers](https://github.com/nxn0/dsa/tree/master/0029-divide-two-integers) |
 <!---LeetCode Topics End-->
