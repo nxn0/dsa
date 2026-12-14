@@ -13,6 +13,7 @@ personal archive. code is pushed automatically.
 | [1477-product-of-the-last-k-numbers](https://github.com/nxn0/dsa/tree/master/1477-product-of-the-last-k-numbers) |
 | [1631-number-of-sub-arrays-with-odd-sum](https://github.com/nxn0/dsa/tree/master/1631-number-of-sub-arrays-with-odd-sum) |
 | [2012-process-tasks-using-servers](https://github.com/nxn0/dsa/tree/master/2012-process-tasks-using-servers) |
+| [2193-count-fertile-pyramids-in-a-land](https://github.com/nxn0/dsa/tree/master/2193-count-fertile-pyramids-in-a-land) |
 | [2388-replace-elements-in-an-array](https://github.com/nxn0/dsa/tree/master/2388-replace-elements-in-an-array) |
 | [2393-match-substring-after-replacement](https://github.com/nxn0/dsa/tree/master/2393-match-substring-after-replacement) |
 | [3372-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/nxn0/dsa/tree/master/3372-longest-strictly-increasing-or-strictly-decreasing-subarray) |
@@ -43,6 +44,7 @@ personal archive. code is pushed automatically.
 |  |
 | ------- |
 | [1396-count-servers-that-communicate](https://github.com/nxn0/dsa/tree/master/1396-count-servers-that-communicate) |
+| [2193-count-fertile-pyramids-in-a-land](https://github.com/nxn0/dsa/tree/master/2193-count-fertile-pyramids-in-a-land) |
 ## Counting
 |  |
 | ------- |
@@ -52,6 +54,7 @@ personal archive. code is pushed automatically.
 | ------- |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/nxn0/dsa/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [1631-number-of-sub-arrays-with-odd-sum](https://github.com/nxn0/dsa/tree/master/1631-number-of-sub-arrays-with-odd-sum) |
+| [2193-count-fertile-pyramids-in-a-land](https://github.com/nxn0/dsa/tree/master/2193-count-fertile-pyramids-in-a-land) |
 | [2879-minimum-changes-to-make-k-semi-palindromes](https://github.com/nxn0/dsa/tree/master/2879-minimum-changes-to-make-k-semi-palindromes) |
 | [4041-climbing-stairs-ii](https://github.com/nxn0/dsa/tree/master/4041-climbing-stairs-ii) |
 ## Math
