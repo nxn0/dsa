@@ -23,6 +23,7 @@ personal archive. code is pushed automatically.
 | [3674-count-non-decreasing-subarrays-after-k-operations](https://github.com/nxn0/dsa/tree/master/3674-count-non-decreasing-subarrays-after-k-operations) |
 | [3702-maximum-subarray-with-equal-products](https://github.com/nxn0/dsa/tree/master/3702-maximum-subarray-with-equal-products) |
 | [4041-climbing-stairs-ii](https://github.com/nxn0/dsa/tree/master/4041-climbing-stairs-ii) |
+| [4098-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/nxn0/dsa/tree/master/4098-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/nxn0/dsa/tree/master/4101-maximum-product-of-three-elements-after-one-replacement) |
 ## Heap (Priority Queue)
 |  |
@@ -61,6 +62,7 @@ personal archive. code is pushed automatically.
 | [2193-count-fertile-pyramids-in-a-land](https://github.com/nxn0/dsa/tree/master/2193-count-fertile-pyramids-in-a-land) |
 | [2879-minimum-changes-to-make-k-semi-palindromes](https://github.com/nxn0/dsa/tree/master/2879-minimum-changes-to-make-k-semi-palindromes) |
 | [4041-climbing-stairs-ii](https://github.com/nxn0/dsa/tree/master/4041-climbing-stairs-ii) |
+| [4098-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/nxn0/dsa/tree/master/4098-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Math
 |  |
 | ------- |
