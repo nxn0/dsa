@@ -25,6 +25,7 @@ personal archive. code is pushed automatically.
 | [4041-climbing-stairs-ii](https://github.com/nxn0/dsa/tree/master/4041-climbing-stairs-ii) |
 | [4098-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/nxn0/dsa/tree/master/4098-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/nxn0/dsa/tree/master/4101-maximum-product-of-three-elements-after-one-replacement) |
+| [4230-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/nxn0/dsa/tree/master/4230-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -157,6 +158,7 @@ personal archive. code is pushed automatically.
 |  |
 | ------- |
 | [3702-maximum-subarray-with-equal-products](https://github.com/nxn0/dsa/tree/master/3702-maximum-subarray-with-equal-products) |
+| [4230-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/nxn0/dsa/tree/master/4230-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 ## Number Theory
 |  |
 | ------- |
