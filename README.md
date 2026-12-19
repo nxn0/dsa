@@ -13,6 +13,7 @@ personal archive. code is pushed automatically.
 | [1477-product-of-the-last-k-numbers](https://github.com/nxn0/dsa/tree/master/1477-product-of-the-last-k-numbers) |
 | [1631-number-of-sub-arrays-with-odd-sum](https://github.com/nxn0/dsa/tree/master/1631-number-of-sub-arrays-with-odd-sum) |
 | [2012-process-tasks-using-servers](https://github.com/nxn0/dsa/tree/master/2012-process-tasks-using-servers) |
+| [2093-check-if-string-is-a-prefix-of-array](https://github.com/nxn0/dsa/tree/master/2093-check-if-string-is-a-prefix-of-array) |
 | [2103-find-all-groups-of-farmland](https://github.com/nxn0/dsa/tree/master/2103-find-all-groups-of-farmland) |
 | [2193-count-fertile-pyramids-in-a-land](https://github.com/nxn0/dsa/tree/master/2193-count-fertile-pyramids-in-a-land) |
 | [2388-replace-elements-in-an-array](https://github.com/nxn0/dsa/tree/master/2388-replace-elements-in-an-array) |
@@ -116,6 +117,7 @@ personal archive. code is pushed automatically.
 | ------- |
 | [0412-fizz-buzz](https://github.com/nxn0/dsa/tree/master/0412-fizz-buzz) |
 | [1954-replace-all-digits-with-characters](https://github.com/nxn0/dsa/tree/master/1954-replace-all-digits-with-characters) |
+| [2093-check-if-string-is-a-prefix-of-array](https://github.com/nxn0/dsa/tree/master/2093-check-if-string-is-a-prefix-of-array) |
 | [2243-check-if-all-as-appears-before-all-bs](https://github.com/nxn0/dsa/tree/master/2243-check-if-all-as-appears-before-all-bs) |
 | [2361-calculate-digit-sum-of-a-string](https://github.com/nxn0/dsa/tree/master/2361-calculate-digit-sum-of-a-string) |
 | [2393-match-substring-after-replacement](https://github.com/nxn0/dsa/tree/master/2393-match-substring-after-replacement) |
@@ -132,6 +134,7 @@ personal archive. code is pushed automatically.
 ## Two Pointers
 |  |
 | ------- |
+| [2093-check-if-string-is-a-prefix-of-array](https://github.com/nxn0/dsa/tree/master/2093-check-if-string-is-a-prefix-of-array) |
 | [2879-minimum-changes-to-make-k-semi-palindromes](https://github.com/nxn0/dsa/tree/master/2879-minimum-changes-to-make-k-semi-palindromes) |
 | [4346-subsequence-after-one-replacement](https://github.com/nxn0/dsa/tree/master/4346-subsequence-after-one-replacement) |
 ## Hash Table
