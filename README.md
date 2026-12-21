@@ -61,6 +61,7 @@ personal archive. code is pushed automatically.
 | ------- |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/nxn0/dsa/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [1631-number-of-sub-arrays-with-odd-sum](https://github.com/nxn0/dsa/tree/master/1631-number-of-sub-arrays-with-odd-sum) |
+| [2184-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/nxn0/dsa/tree/master/2184-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2193-count-fertile-pyramids-in-a-land](https://github.com/nxn0/dsa/tree/master/2193-count-fertile-pyramids-in-a-land) |
 | [2879-minimum-changes-to-make-k-semi-palindromes](https://github.com/nxn0/dsa/tree/master/2879-minimum-changes-to-make-k-semi-palindromes) |
 | [4041-climbing-stairs-ii](https://github.com/nxn0/dsa/tree/master/4041-climbing-stairs-ii) |
@@ -118,6 +119,7 @@ personal archive. code is pushed automatically.
 | [0412-fizz-buzz](https://github.com/nxn0/dsa/tree/master/0412-fizz-buzz) |
 | [1954-replace-all-digits-with-characters](https://github.com/nxn0/dsa/tree/master/1954-replace-all-digits-with-characters) |
 | [2093-check-if-string-is-a-prefix-of-array](https://github.com/nxn0/dsa/tree/master/2093-check-if-string-is-a-prefix-of-array) |
+| [2184-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/nxn0/dsa/tree/master/2184-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2243-check-if-all-as-appears-before-all-bs](https://github.com/nxn0/dsa/tree/master/2243-check-if-all-as-appears-before-all-bs) |
 | [2361-calculate-digit-sum-of-a-string](https://github.com/nxn0/dsa/tree/master/2361-calculate-digit-sum-of-a-string) |
 | [2393-match-substring-after-replacement](https://github.com/nxn0/dsa/tree/master/2393-match-substring-after-replacement) |
