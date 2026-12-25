@@ -34,12 +34,14 @@ personal archive. code is pushed automatically.
 ## Depth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/nxn0/dsa/tree/master/0672-bulb-switcher-ii) |
 | [1396-count-servers-that-communicate](https://github.com/nxn0/dsa/tree/master/1396-count-servers-that-communicate) |
 | [2103-find-all-groups-of-farmland](https://github.com/nxn0/dsa/tree/master/2103-find-all-groups-of-farmland) |
 | [3576-find-subtree-sizes-after-changes](https://github.com/nxn0/dsa/tree/master/3576-find-subtree-sizes-after-changes) |
 ## Breadth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/nxn0/dsa/tree/master/0672-bulb-switcher-ii) |
 | [1396-count-servers-that-communicate](https://github.com/nxn0/dsa/tree/master/1396-count-servers-that-communicate) |
 | [2103-find-all-groups-of-farmland](https://github.com/nxn0/dsa/tree/master/2103-find-all-groups-of-farmland) |
 ## Union-Find
@@ -72,6 +74,7 @@ personal archive. code is pushed automatically.
 | [0029-divide-two-integers](https://github.com/nxn0/dsa/tree/master/0029-divide-two-integers) |
 | [0319-bulb-switcher](https://github.com/nxn0/dsa/tree/master/0319-bulb-switcher) |
 | [0412-fizz-buzz](https://github.com/nxn0/dsa/tree/master/0412-fizz-buzz) |
+| [0672-bulb-switcher-ii](https://github.com/nxn0/dsa/tree/master/0672-bulb-switcher-ii) |
 | [1477-product-of-the-last-k-numbers](https://github.com/nxn0/dsa/tree/master/1477-product-of-the-last-k-numbers) |
 | [1631-number-of-sub-arrays-with-odd-sum](https://github.com/nxn0/dsa/tree/master/1631-number-of-sub-arrays-with-odd-sum) |
 | [3702-maximum-subarray-with-equal-products](https://github.com/nxn0/dsa/tree/master/3702-maximum-subarray-with-equal-products) |
@@ -181,6 +184,7 @@ personal archive. code is pushed automatically.
 |  |
 | ------- |
 | [0029-divide-two-integers](https://github.com/nxn0/dsa/tree/master/0029-divide-two-integers) |
+| [0672-bulb-switcher-ii](https://github.com/nxn0/dsa/tree/master/0672-bulb-switcher-ii) |
 ## Brainteaser
 |  |
 | ------- |
