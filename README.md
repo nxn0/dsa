@@ -70,6 +70,7 @@ personal archive. code is pushed automatically.
 |  |
 | ------- |
 | [0029-divide-two-integers](https://github.com/nxn0/dsa/tree/master/0029-divide-two-integers) |
+| [0319-bulb-switcher](https://github.com/nxn0/dsa/tree/master/0319-bulb-switcher) |
 | [0412-fizz-buzz](https://github.com/nxn0/dsa/tree/master/0412-fizz-buzz) |
 | [1477-product-of-the-last-k-numbers](https://github.com/nxn0/dsa/tree/master/1477-product-of-the-last-k-numbers) |
 | [1631-number-of-sub-arrays-with-odd-sum](https://github.com/nxn0/dsa/tree/master/1631-number-of-sub-arrays-with-odd-sum) |
@@ -180,4 +181,8 @@ personal archive. code is pushed automatically.
 |  |
 | ------- |
 | [0029-divide-two-integers](https://github.com/nxn0/dsa/tree/master/0029-divide-two-integers) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/nxn0/dsa/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
