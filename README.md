@@ -80,6 +80,7 @@ personal archive. code is pushed automatically.
 | [3702-maximum-subarray-with-equal-products](https://github.com/nxn0/dsa/tree/master/3702-maximum-subarray-with-equal-products) |
 | [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/nxn0/dsa/tree/master/4101-maximum-product-of-three-elements-after-one-replacement) |
 | [4147-minimum-cost-to-acquire-required-items](https://github.com/nxn0/dsa/tree/master/4147-minimum-cost-to-acquire-required-items) |
+| [4275-traffic-signal-color](https://github.com/nxn0/dsa/tree/master/4275-traffic-signal-color) |
 ## Greedy
 |  |
 | ------- |
@@ -130,6 +131,7 @@ personal archive. code is pushed automatically.
 | [2879-minimum-changes-to-make-k-semi-palindromes](https://github.com/nxn0/dsa/tree/master/2879-minimum-changes-to-make-k-semi-palindromes) |
 | [3174-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/nxn0/dsa/tree/master/3174-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3576-find-subtree-sizes-after-changes](https://github.com/nxn0/dsa/tree/master/3576-find-subtree-sizes-after-changes) |
+| [4275-traffic-signal-color](https://github.com/nxn0/dsa/tree/master/4275-traffic-signal-color) |
 | [4346-subsequence-after-one-replacement](https://github.com/nxn0/dsa/tree/master/4346-subsequence-after-one-replacement) |
 ## Simulation
 |  |
@@ -137,6 +139,7 @@ personal archive. code is pushed automatically.
 | [0412-fizz-buzz](https://github.com/nxn0/dsa/tree/master/0412-fizz-buzz) |
 | [2361-calculate-digit-sum-of-a-string](https://github.com/nxn0/dsa/tree/master/2361-calculate-digit-sum-of-a-string) |
 | [2388-replace-elements-in-an-array](https://github.com/nxn0/dsa/tree/master/2388-replace-elements-in-an-array) |
+| [4275-traffic-signal-color](https://github.com/nxn0/dsa/tree/master/4275-traffic-signal-color) |
 ## Two Pointers
 |  |
 | ------- |
