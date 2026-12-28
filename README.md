@@ -27,6 +27,7 @@ personal archive. code is pushed automatically.
 | [4098-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/nxn0/dsa/tree/master/4098-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/nxn0/dsa/tree/master/4101-maximum-product-of-three-elements-after-one-replacement) |
 | [4230-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/nxn0/dsa/tree/master/4230-longest-arithmetic-sequence-after-changing-at-most-one-element) |
+| [4330-minimum-lights-to-illuminate-a-road](https://github.com/nxn0/dsa/tree/master/4330-minimum-lights-to-illuminate-a-road) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -118,6 +119,7 @@ personal archive. code is pushed automatically.
 | [1477-product-of-the-last-k-numbers](https://github.com/nxn0/dsa/tree/master/1477-product-of-the-last-k-numbers) |
 | [1631-number-of-sub-arrays-with-odd-sum](https://github.com/nxn0/dsa/tree/master/1631-number-of-sub-arrays-with-odd-sum) |
 | [3644-minimum-positive-sum-subarray](https://github.com/nxn0/dsa/tree/master/3644-minimum-positive-sum-subarray) |
+| [4330-minimum-lights-to-illuminate-a-road](https://github.com/nxn0/dsa/tree/master/4330-minimum-lights-to-illuminate-a-road) |
 ## String
 |  |
 | ------- |
