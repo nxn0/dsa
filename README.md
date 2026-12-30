@@ -15,6 +15,7 @@ personal archive. code is pushed automatically.
 | [2012-process-tasks-using-servers](https://github.com/nxn0/dsa/tree/master/2012-process-tasks-using-servers) |
 | [2093-check-if-string-is-a-prefix-of-array](https://github.com/nxn0/dsa/tree/master/2093-check-if-string-is-a-prefix-of-array) |
 | [2103-find-all-groups-of-farmland](https://github.com/nxn0/dsa/tree/master/2103-find-all-groups-of-farmland) |
+| [2163-kth-distinct-string-in-an-array](https://github.com/nxn0/dsa/tree/master/2163-kth-distinct-string-in-an-array) |
 | [2193-count-fertile-pyramids-in-a-land](https://github.com/nxn0/dsa/tree/master/2193-count-fertile-pyramids-in-a-land) |
 | [2388-replace-elements-in-an-array](https://github.com/nxn0/dsa/tree/master/2388-replace-elements-in-an-array) |
 | [2393-match-substring-after-replacement](https://github.com/nxn0/dsa/tree/master/2393-match-substring-after-replacement) |
@@ -60,6 +61,7 @@ personal archive. code is pushed automatically.
 |  |
 | ------- |
 | [1396-count-servers-that-communicate](https://github.com/nxn0/dsa/tree/master/1396-count-servers-that-communicate) |
+| [2163-kth-distinct-string-in-an-array](https://github.com/nxn0/dsa/tree/master/2163-kth-distinct-string-in-an-array) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -128,6 +130,7 @@ personal archive. code is pushed automatically.
 | [0412-fizz-buzz](https://github.com/nxn0/dsa/tree/master/0412-fizz-buzz) |
 | [1954-replace-all-digits-with-characters](https://github.com/nxn0/dsa/tree/master/1954-replace-all-digits-with-characters) |
 | [2093-check-if-string-is-a-prefix-of-array](https://github.com/nxn0/dsa/tree/master/2093-check-if-string-is-a-prefix-of-array) |
+| [2163-kth-distinct-string-in-an-array](https://github.com/nxn0/dsa/tree/master/2163-kth-distinct-string-in-an-array) |
 | [2184-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/nxn0/dsa/tree/master/2184-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2243-check-if-all-as-appears-before-all-bs](https://github.com/nxn0/dsa/tree/master/2243-check-if-all-as-appears-before-all-bs) |
 | [2361-calculate-digit-sum-of-a-string](https://github.com/nxn0/dsa/tree/master/2361-calculate-digit-sum-of-a-string) |
@@ -154,6 +157,7 @@ personal archive. code is pushed automatically.
 |  |
 | ------- |
 | [1459-apply-discount-every-n-orders](https://github.com/nxn0/dsa/tree/master/1459-apply-discount-every-n-orders) |
+| [2163-kth-distinct-string-in-an-array](https://github.com/nxn0/dsa/tree/master/2163-kth-distinct-string-in-an-array) |
 | [2388-replace-elements-in-an-array](https://github.com/nxn0/dsa/tree/master/2388-replace-elements-in-an-array) |
 | [2393-match-substring-after-replacement](https://github.com/nxn0/dsa/tree/master/2393-match-substring-after-replacement) |
 | [3576-find-subtree-sizes-after-changes](https://github.com/nxn0/dsa/tree/master/3576-find-subtree-sizes-after-changes) |
